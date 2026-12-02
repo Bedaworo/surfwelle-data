@@ -54,3 +54,4 @@
 {"at":"2026-12-01T07:01:28.580Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":8,"p":0.5347413461538462,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":45}
 {"at":"2026-12-02T03:01:32.881Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":4,"p":0.6041157692307695,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":40}
 {"at":"2026-12-02T04:01:37.567Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":5,"p":0.7737018867924528,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":45}
+{"at":"2026-12-02T05:01:58.802Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":6,"p":0.7607676923076925,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":45}

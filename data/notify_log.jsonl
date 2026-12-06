@@ -82,3 +82,4 @@
 {"at":"2026-12-05T08:31:25.180Z","type":"warn","text":"🌊🏄🏼⭐ in 5 Tagen zu 84 %","dry":false,"profile":"1|70","day":"2026-12-10","p":84,"stars":1}
 {"at":"2026-12-05T08:31:25.180Z","type":"warn","text":"🌊🏄🏼⭐ in 5 Tagen zu 84 %","dry":false,"profile":"1|80","day":"2026-12-10","p":84,"stars":1}
 {"at":"2026-12-06T03:01:30.020Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":4,"p":0.22055702970297011,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":26}
+{"at":"2026-12-06T04:01:32.414Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":5,"p":0.19802177215189876,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":26}

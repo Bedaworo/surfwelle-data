@@ -125,3 +125,9 @@
 {"at":"2026-12-09T04:01:38.744Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":5,"p":0.022154022112085392,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":20}
 {"at":"2026-12-09T05:01:38.701Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":6,"p":0.06764582539077393,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":19}
 {"at":"2026-12-09T06:01:32.511Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":7,"p":0.11792779260388869,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":18}
+{"at":"2026-12-09T07:01:43.165Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":8,"p":0.16172430968501617,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":17}
+{"at":"2026-12-09T07:01:43.165Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"2|50","day":"2026-12-15","p":99,"stars":2}
+{"at":"2026-12-09T07:01:43.165Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"2|60","day":"2026-12-15","p":99,"stars":2}
+{"at":"2026-12-09T07:01:43.165Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"2|70","day":"2026-12-15","p":99,"stars":2}
+{"at":"2026-12-09T07:01:43.165Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"2|80","day":"2026-12-15","p":99,"stars":2}
+{"at":"2026-12-09T07:01:43.165Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"2|90","day":"2026-12-15","p":99,"stars":2}

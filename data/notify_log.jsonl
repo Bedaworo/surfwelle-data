@@ -136,3 +136,4 @@
 {"at":"2026-12-09T17:16:12.548Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"1|70","day":"2026-12-15","p":99,"stars":2}
 {"at":"2026-12-09T17:16:12.548Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"1|80","day":"2026-12-15","p":99,"stars":2}
 {"at":"2026-12-09T17:16:12.548Z","type":"warn","text":"🌊🏄🏼⭐⭐ in 6 Tagen zu 99 %","dry":false,"profile":"1|90","day":"2026-12-15","p":99,"stars":2}
+{"at":"2026-12-10T03:01:38.116Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":4,"p":0.8279902974489256,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":41}

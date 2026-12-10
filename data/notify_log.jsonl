@@ -141,3 +141,8 @@
 {"at":"2026-12-10T05:16:10.073Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":6,"p":0.7943017614057373,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":46}
 {"at":"2026-12-10T06:01:44.817Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":7,"p":0.7900716354398221,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":48}
 {"at":"2026-12-10T07:01:37.424Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":8,"p":0.7953228262940616,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":49}
+{"at":"2026-12-10T10:56:36.069Z","type":"warn","text":"🌊🏄🏼⭐⭐ morgen zu 97 %","dry":false,"profile":"2|50","day":"2026-12-11","p":97,"stars":2}
+{"at":"2026-12-10T10:56:36.069Z","type":"warn","text":"🌊🏄🏼⭐⭐ morgen zu 97 %","dry":false,"profile":"2|60","day":"2026-12-11","p":97,"stars":2}
+{"at":"2026-12-10T10:56:36.069Z","type":"warn","text":"🌊🏄🏼⭐⭐ morgen zu 97 %","dry":false,"profile":"2|70","day":"2026-12-11","p":97,"stars":2}
+{"at":"2026-12-10T10:56:36.069Z","type":"warn","text":"🌊🏄🏼⭐⭐ morgen zu 97 %","dry":false,"profile":"2|80","day":"2026-12-11","p":97,"stars":2}
+{"at":"2026-12-10T10:56:36.069Z","type":"warn","text":"🌊🏄🏼⭐⭐ morgen zu 97 %","dry":false,"profile":"2|90","day":"2026-12-11","p":97,"stars":2}

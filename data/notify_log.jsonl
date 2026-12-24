@@ -237,3 +237,4 @@
 {"at":"2026-12-23T07:01:35.714Z","type":"start","text":"🌊🏄🏼⭐ läuft","dry":false,"cm":58,"stars":1}
 {"at":"2026-12-23T07:01:35.714Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":8,"p":1,"hourlyOk":false,"covers":true,"runMin":50,"stars":1,"maxCm":60}
 {"at":"2026-12-23T16:46:06.233Z","type":"stop","text":"🌊😢 läuft nicht","dry":false,"cm":49}
+{"at":"2026-12-24T03:01:27.040Z","type":"daily-skip","text":"keine Tagesprognose","dry":false,"hour":4,"p":0.7219336927223716,"hourlyOk":false,"covers":true,"runMin":0,"stars":0,"maxCm":49}

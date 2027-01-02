@@ -294,3 +294,5 @@
 {"at":"2027-01-02T04:01:29.817Z","type":"daily","text":"🌊🏄🏼⭐⭐⭐ heute zu 100 %","dry":false,"hour":5,"p":1,"hourlyOk":true,"covers":true,"runMin":710,"stars":3,"maxCm":84}
 {"at":"2027-01-02T05:01:24.170Z","type":"daily","text":"🌊🏄🏼⭐⭐⭐ heute zu 100 %","dry":false,"hour":6,"p":1,"hourlyOk":true,"covers":true,"runMin":710,"stars":3,"maxCm":83}
 {"at":"2027-01-02T06:01:32.173Z","type":"daily","text":"🌊🏄🏼⭐⭐⭐ heute zu 100 %","dry":false,"hour":7,"p":1,"hourlyOk":true,"covers":true,"runMin":710,"stars":3,"maxCm":82}
+{"at":"2027-01-02T07:01:35.586Z","type":"start","text":"🌊🏄🏼⭐⭐⭐ läuft","dry":false,"cm":79,"stars":3}
+{"at":"2027-01-02T07:01:35.586Z","type":"daily","text":"🌊🏄🏼⭐⭐⭐ heute zu 100 %","dry":false,"hour":8,"p":1,"hourlyOk":true,"covers":true,"runMin":700,"stars":3,"maxCm":81}
